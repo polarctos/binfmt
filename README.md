@@ -30,6 +30,7 @@ Prints similar to:
     "linux/amd64",
     "linux/arm64",
     "linux/riscv64",
+    "linux/ppc64",
     "linux/ppc64le",
     "linux/s390x",
     "linux/386",
@@ -40,6 +41,7 @@ Prints similar to:
     "qemu-aarch64",
     "qemu-arm",
     "qemu-i386",
+    "qemu-ppc64",
     "qemu-ppc64le",
     "qemu-riscv64",
     "qemu-s390x"

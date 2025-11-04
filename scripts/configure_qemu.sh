@@ -30,6 +30,9 @@ if [ -z "$QEMU_TARGETS" ]; then
       if [ "$arch" != "riscv64" ]; then
         QEMU_TARGETS="$QEMU_TARGETS riscv64-linux-user"
       fi
+      if [ "$arch" != "ppc64" ]; then
+        QEMU_TARGETS="$QEMU_TARGETS ppc64-linux-user"
+      fi
       if [ "$arch" != "ppc64le" ]; then
         QEMU_TARGETS="$QEMU_TARGETS ppc64le-linux-user"
       fi
